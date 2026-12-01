@@ -157,8 +157,13 @@ The optional `metadata` field:
 metadata:
   author: example-org
   version: "1.0"
+  source: https://github.com/example-org/skills/tree/main/pdf-processing
 ```
 </Card>
+
+<Note>
+If you want to record a skill's version or where it came from, `version` and `source` are the names tools already look for. `version` is a string such as `"1.0"`. `source` is an `https://` URL of the skill's folder upstream, so a copied skill still says where to check for updates. These are conventions, not requirements: clients don't have to read them, and `source` is a hint about where a skill came from, not proof.
+</Note>
 
 #### `allowed-tools` field
 
