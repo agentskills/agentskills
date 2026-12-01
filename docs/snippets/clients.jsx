@@ -413,4 +413,13 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "a13n",
+    description: "Agent Foundation (a13n) is an open-source agent harness, local CLI/WebUI, and self-hosted runtime with native SKILL.md discovery and on-demand loading.",
+    url: "https://a13n.dev/",
+    lightSrc: "/images/logos/a13n/light.svg",
+    darkSrc: "/images/logos/a13n/dark.svg",
+    instructionsUrl: "https://a13n.dev/docs/a13n-harness/skills/",
+    sourceCodeUrl: "https://github.com/converge-ai-labs/agent-foundation",
+  },
 ];
