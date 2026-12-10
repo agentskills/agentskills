@@ -6,6 +6,12 @@ description: "How to test whether your skill produces good outputs using eval-dr
 
 You wrote a skill, tried it on a prompt, and it seemed to work. But does it work reliably — across varied prompts, in edge cases, better than no skill at all? Running structured evaluations (evals) answers these questions and gives you a feedback loop for improving the skill systematically.
 
+## Check the skill before running evals
+
+Run your usual structural validator first to check required metadata and naming. Then review the instructions in the body for clear limits, failure handling, and output requirements. An optional local linter can flag some omissions and conflicts for review.
+
+For example, change `Retry until success.` to `Retry at most three times. Stop after three failed attempts and return the error.` If you automate the check, include controls such as a quoted retry example and a conditional retry with an explicit limit. Then run an eval where all attempts fail, and check the final output and the number of attempts in the transcript.
+
 ## Designing test cases
 
 A test case has three parts:
