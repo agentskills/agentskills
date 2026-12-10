@@ -17,11 +17,11 @@ export const clients = [
   {
     name: "ZeroClaw",
     description: "ZeroClaw is an open-source, Rust-first AI agent runtime for local, provider-agnostic personal agents with Agent Skills support.",
-    url: "https://www.zeroclawlabs.ai/",
+    url: "https://www.zeroclaw.com/",
     lightSrc: "/images/logos/zeroclaw/zeroclaw-logo-light.png",
     darkSrc: "/images/logos/zeroclaw/zeroclaw-logo-dark.png",
     scale: 0.45,
-    instructionsUrl: "https://docs.zeroclawlabs.ai/master/en/tools/skills.html",
+    instructionsUrl: "https://docs.zeroclaw.com/stable/en/tools/skills.html",
     sourceCodeUrl: "https://github.com/zeroclaw-labs/zeroclaw",
   },
   {
