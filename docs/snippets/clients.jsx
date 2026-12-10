@@ -413,4 +413,13 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "CodeNeter",
+    description: "CodeNeter is an AI coding agent for building software with the models you choose. Available in the desktop app, terminal, and editor.",
+    url: "https://codeneter.com/",
+    lightSrc: "/images/logos/codeneter/codeneter-logo-light.svg",
+    darkSrc: "/images/logos/codeneter/codeneter-logo-dark.svg",
+    scale: 0.6,
+    instructionsUrl: "https://codeneter.com/docs/customize/skills",
+  },
 ];
