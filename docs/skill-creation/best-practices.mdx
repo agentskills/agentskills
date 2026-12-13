@@ -158,15 +158,13 @@ Join the `orders` table to `customers` on `customer_id`, filter where
 
 This doesn't mean skills can't include specific details — output format templates (see [Templates for output format](#templates-for-output-format)), constraints like "never output PII," and tool-specific instructions are all valuable. The point is that the *approach* should generalize even when individual details are specific.
 
-### Help users continue when a skill needs their input
+### Explain unfamiliar workflows with everyday examples
 
-When a skill needs a user to act, decide, or report what they see, explain what has been confirmed, what is still pending, and who should act next. Use names the user can recognize on screen, describe the expected result, and give a short example of what to report if it differs. Resolve details the agent can check itself. Base progress on tool results or attributed user observations, and say when the outcome is still unknown.
+When a workflow is hard for a newcomer to picture, use a familiar action to explain what the skill is doing. Match each part of the example to an actual step. Use words someone with no technical background can understand, and show where the current run is based on confirmed evidence.
 
-For example, a skill that starts a mini-app preview can distinguish between a QR code being ready, the phone connecting, and the updated page opening. If the user says they scanned the code and the connection is still unconfirmed, the skill might say:
+For example, a phone preview is like making a video call. Having a number ready, getting connected, and seeing the other person are three different moments. In the preview, those correspond to the QR code being ready, the phone connecting, and the page appearing on the phone. If the phone is connected and the page has yet to be verified, show that uncertainty in the real workflow.
 
-> I’ll check the connection from the computer. Tell me what you see on your phone. You can reply, “After scanning, I see [screen or message].”
-
-For a handoff that branches or spans devices or screens, consider a short diagram to show completed steps, the current step, and the next action. Label illustrative flows separately from live status. Provide equivalent text so the user can continue in a terminal, with a screen reader, or when the diagram cannot render.
+A short paired diagram can make the mapping visible. Offer the same explanation in text and clearly label the everyday example. Test comprehension with a different state, such as a connected phone with a blank screen. Ask a first-time user to explain what happened in their own words, without giving them a script.
 
 ## Patterns for effective instructions
 
