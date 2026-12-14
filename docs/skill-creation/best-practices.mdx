@@ -158,6 +158,38 @@ Join the `orders` table to `customers` on `customer_id`, filter where
 
 This doesn't mean skills can't include specific details — output format templates (see [Templates for output format](#templates-for-output-format)), constraints like "never output PII," and tool-specific instructions are all valuable. The point is that the *approach* should generalize even when individual details are specific.
 
+### Add layered cognitive annotations to a workflow
+
+A skill can carry out its procedure and still fall short of the user's expected result. When the outcome is missing, partial, or unverified, technical status alone can leave a newcomer guessing what happened. For skills used by people unfamiliar with the domain, add an optional explanation alongside the procedure. Give users enough of a mental model to interpret a different outcome and describe what they observe in their own words.
+
+Tie each annotation to an existing checkpoint and the result the user expects. In `SKILL.md`, link to a reference file and state when to read it. For each checkpoint worth explaining, record the observation that confirms it and write three layers of detail.
+
+1. **Plain-language meaning.** Describe what the observation establishes in the current run and which part of the requested result still needs verification.
+2. **Everyday analogy.** Map familiar milestones to the actual workflow. Use as many milestones as the user needs to understand the gap. Label the analogy as an illustration.
+3. **Technical detail.** Keep the relevant term or signal and its precise meaning available for diagnosis. Include only details needed for the explanation.
+
+In a phone preview, the expected result is the revised page visible on the phone. Add a reference after the existing steps.
+
+```markdown SKILL.md
+If the requested page is missing, partial, or unverified when reporting the
+result, read [Workflow annotations](references/workflow-annotations.md).
+Match the explanation to evidence from this preview session.
+```
+
+In `references/workflow-annotations.md`, lay out the checkpoints and their annotations.
+
+| Checkpoint | Confirming observation | Plain-language meaning | Everyday analogy | Technical detail |
+| --- | --- | --- | --- | --- |
+| Code ready | The tool reports `ready` for this preview | The computer has prepared a code the phone can scan. | You have the number for a video call. | `ready` confirms code availability. |
+| Phone connected | The tool reports `device-connected` for this preview | The phone connected. Whether the changed page appeared needs a separate observation. | The call connected. Getting a picture is a separate step. | `device-connected` confirms a connection for this session. |
+| Revised page visible | A current screen observation shows the requested change | The phone shows the page with this change. | You can see the other person on the call. | Use a visible marker of the requested revision to check completion. |
+
+Start with the plain-language explanation. Add the analogy if it helps the user understand what is missing and offer technical detail when useful. For a connection with no screen observation, an explanation could read, “The phone connected. We still haven't seen whether the changed page appeared. It's like a video call that has connected when you haven't seen the picture yet.” If the user reports a blank screen or a different-looking page, attribute the observation to them. Keep the cause open until there is evidence. If evidence is missing or conflicting, explain what is known and leave the disputed result open.
+
+A graphical client can show the analogy and workflow side by side. Use the same labels and evidence in text so the explanation works in a terminal or with a screen reader. Use the procedure's existing completion and recovery criteria in every presentation.
+
+To [evaluate the skill](/skill-creation/evaluating-skills), compare a plain-language explanation with the same facts plus the annotations. Give first-time users a new case, such as a connected phone showing the previous page. Ask them to explain the expected result, what the run confirmed, and what they would say to describe the problem. Record accuracy and perceived effort. Also check that the agent distinguishes a reported observation from an unverified result.
+
 ## Patterns for effective instructions
 
 These are reusable techniques for structuring skill content. Not every skill needs all of them — use the ones that fit your task.
