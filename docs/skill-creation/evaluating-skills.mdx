@@ -154,7 +154,7 @@ Add assertions to each test case in `evals/evals.json`:
       "files": ["evals/files/sales_2025.csv"],
       "assertions": [
         "The output includes a bar chart image file",
-        "The chart shows exactly 3 months",
+        "The chart shows exactly the top three months by revenue, with values matching sales_2025.csv",
         "Both axes are labeled",
         "The chart title or caption mentions revenue"
       ]
@@ -162,6 +162,8 @@ Add assertions to each test case in `evals/evals.json`:
   ]
 }
 ```
+
+Suppose the CSV lists revenue in dollars for March (90), April (10), July (80), and November (70). A chart that replaces November with April still has three bars. Check the months and their values against the CSV.
 
 ## Grading outputs
 
@@ -178,9 +180,9 @@ The simplest approach is to give the outputs and assertions to an LLM and ask it
       "evidence": "Found chart.png (45KB) in outputs directory"
     },
     {
-      "text": "The chart shows exactly 3 months",
+      "text": "The chart shows exactly the top three months by revenue, with values matching sales_2025.csv",
       "passed": true,
-      "evidence": "Chart displays bars for March, July, and November"
+      "evidence": "Chart shows March ($90), July ($80), and November ($70), matching the three largest values in the CSV."
     },
     {
       "text": "Both axes are labeled",
