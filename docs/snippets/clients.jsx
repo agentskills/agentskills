@@ -413,4 +413,13 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "Plurnk",
+    description: "Plurnk is an open-source, provider-agnostic agentic operating environment with native ACPv2, lazy MCP projection, and standard Agent Skills support across local folders, Git remotes, and MCP servers.",
+    url: "https://github.com/plurnk",
+    lightSrc: "/images/logos/plurnk/plurnk-light.svg",
+    darkSrc: "/images/logos/plurnk/plurnk-dark.svg",
+    instructionsUrl: "https://github.com/plurnk/plurnk-service/blob/main/plurnk-skills/README.md",
+    sourceCodeUrl: "https://github.com/plurnk/plurnk-service",
+  },
 ];
