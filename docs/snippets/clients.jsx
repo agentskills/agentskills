@@ -413,4 +413,13 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
-];
+
+  {
+    name: "ToonDeck",
+    description: "ToonDeck is a local console for AI agents: every MCP server, skill, model and API key in one deck, which also launches the agents themselves. A single skills folder is validated and synced into Claude Code, Codex, Roo, OpenCode and Catpaw, so a skill written once is loadable everywhere.",
+    url: "https://github.com/activeing123/toondeck",
+    lightSrc: "/images/logos/toondeck/toondeck-logo-on-white.svg",
+    darkSrc: "/images/logos/toondeck/toondeck-logo-on-dark.svg",
+    instructionsUrl: "https://github.com/activeing123/toondeck#skills",
+  },
+]
