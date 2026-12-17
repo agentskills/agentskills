@@ -244,4 +244,4 @@ Use the [skills-ref](https://github.com/agentskills/agentskills/tree/main/skills
 skills-ref validate ./my-skill
 ```
 
-This checks that your `SKILL.md` frontmatter is valid and follows all naming conventions.
+The reference command parses the YAML, checks the permitted top-level fields, and validates `name`, `description`, and `compatibility`. Check the types of [`metadata`](#metadata-field) and [`allowed-tools`](#allowed-tools-field) separately when preparing a portable skill.
