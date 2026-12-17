@@ -1,0 +1,15 @@
+<svg width="520" height="160" viewBox="0 0 520 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ToonDeck">
+  <title>ToonDeck</title>
+  <defs>
+    <linearGradient id="td-grad-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect x="30" y="34" width="86" height="104" rx="16" fill="url(#td-grad-dark)" opacity="0.42"/>
+  <rect x="10" y="22" width="86" height="104" rx="16" fill="url(#td-grad-dark)"/>
+  <path d="M27 50h52" stroke="#0b1020" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+  <path d="M27 73h52" stroke="#0b1020" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+  <path d="M27 96h32" stroke="#0b1020" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+  <text x="124" y="101" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.4" fill="#f8fafc">ToonDeck</text>
+</svg>
