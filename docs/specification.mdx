@@ -163,8 +163,9 @@ metadata:
 #### `allowed-tools` field
 
 The optional `allowed-tools` field:
-- A space-separated string of tools that are pre-approved to run
-- Experimental. Support for this field may vary between agent implementations
+- Write one space-separated YAML string, not a YAML list.
+- The field describes pre-approval for tools the client already exposes. It does not declare dependencies, connect to a tool server, or guarantee that a tool is available.
+- Support is experimental. Clients determine whether they honor the field and which tool names or patterns they recognize.
 
 <Card>
 **Example:**
@@ -172,6 +173,8 @@ The optional `allowed-tools` field:
 allowed-tools: Bash(git:*) Bash(jq:*) Read
 ```
 </Card>
+
+If a client supports MCP tools in this field, use the identifiers and syntax documented by that client. The Agent Skills format does not define a portable MCP tool identifier or a way to list all tools from one server. To list multiple tools from the same server in a supporting client, list each tool separately using that client's syntax.
 
 ### Body content
 
