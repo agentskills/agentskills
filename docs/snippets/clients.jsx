@@ -7,6 +7,15 @@
 */
 export const clients = [
   {
+    name: "DepthNet",
+    description: "DepthNet is an open-source, self-hosted platform for persistent AI agents with long-term memory, autonomous cycles and sandboxed tools. Standard skills are connected from a skill library, loaded on demand, and their scripts run in the agent's sandbox.",
+    url: "https://github.com/rnr1721/depthnet",
+    lightSrc: "/images/logos/depthnet/depthnet-logo-light.svg",
+    darkSrc: "/images/logos/depthnet/depthnet-logo-dark.svg",
+    instructionsUrl: "https://github.com/rnr1721/depthnet/blob/main/docs/plugins/skill.md#standard-skills-agentskillsio",
+    sourceCodeUrl: "https://github.com/rnr1721/depthnet",
+  },
+  {
     name: "Junie",
     description: "Junie is an LLM-agnostic coding agent built for real-world development. It is built on top of the IntelliJ Platform, so it understands your project the same way your editor does.",
     url: "https://junie.jetbrains.com/",
