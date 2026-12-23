@@ -28,8 +28,13 @@ export const LogoCarousel = ({clients}) => {
   );
   const cycleDuration = cycleWidth / PX_PER_SECOND;
 
-  const Logo = ({ client }) => (
-    <a href={client.url} className="block no-underline border-none w-full h-full">
+  const Logo = ({ client, duplicate }) => (
+    <a
+      href={client.url}
+      className="block no-underline border-none w-full h-full"
+      aria-hidden={duplicate || undefined}
+      tabIndex={duplicate ? -1 : undefined}
+    >
       <img className="block dark:hidden object-contain w-full h-full !my-0" src={client.lightSrc} alt={client.name} noZoom />
       <img className="hidden dark:block object-contain w-full h-full !my-0" src={client.darkSrc} alt={client.name} noZoom />
     </a>
@@ -40,7 +45,7 @@ export const LogoCarousel = ({clients}) => {
       <div className="logo-carousel-track" style={{ animation: `logo-scroll ${cycleDuration}s linear infinite` }}>
         {doubled.map((client, i) => (
           <div key={`${client.name}-${i}`} style={{ width: 150 * (client.scale || 1), maxWidth: "100%" }}>
-            <Logo client={client} />
+            <Logo client={client} duplicate={i >= shuffled.length} />
           </div>
         ))}
       </div>

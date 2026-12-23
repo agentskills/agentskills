@@ -102,8 +102,15 @@ body:has(#enable-section-numbers) {
   to { transform: translateX(calc(-50% - 1.5rem)); }
 }
 
+/* Keep the focused link in view while tabbing through the original set. */
+.logo-carousel-track:has(a:focus-visible) {
+  animation: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .logo-carousel-track { animation: none; }
+  .logo-carousel { overflow-x: auto; }
+  .logo-carousel-track { animation: none !important; }
+  .logo-carousel-track > div:has(a[aria-hidden="true"]) { display: none; }
 }
 
 /* Legal notice added to the footer by footer.js */
