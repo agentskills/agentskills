@@ -107,6 +107,8 @@ Execute this task:
 
 For the baseline, use the same prompt but without the skill path, saving to `without_skill/outputs/`.
 
+A fresh session can still discover installed skills automatically. For a no-skill baseline, disable the skill in the client or run in an isolated environment where the client can't discover it. If the client lists available skills, check that the skill is absent before submitting the prompt. Keep the model, inputs, and other settings the same across runs.
+
 When improving an existing skill, use the previous version as your baseline. Snapshot it before editing (`cp -r <skill-path> <workspace>/skill-snapshot/`), point the baseline run at the snapshot, and save to `old_skill/outputs/` instead of `without_skill/`.
 
 ### Capturing timing data
