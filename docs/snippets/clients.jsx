@@ -413,4 +413,14 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "AtomCode",
+    description: "AtomCode is an open-source AI coding agent for the terminal, written in Rust. It works with multiple model providers and runs on macOS, Linux, and Windows.",
+    url: "https://atomcode.atomgit.com/",
+    lightSrc: "/images/logos/atomcode/atomcode-logo-light.svg",
+    darkSrc: "/images/logos/atomcode/atomcode-logo-dark.svg",
+    scale: 0.45,
+    instructionsUrl: "https://atomcode.atomgit.com/docs/en/skills.html",
+    sourceCodeUrl: "https://github.com/atomgit-atomcode/atomcode",
+  },
 ];
