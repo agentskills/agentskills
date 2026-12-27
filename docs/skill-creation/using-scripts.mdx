@@ -88,7 +88,7 @@ When an existing package already does what you need, you can reference it direct
 
 ## Referencing scripts from `SKILL.md`
 
-Use **relative paths from the skill directory root** to reference bundled files. The agent resolves these paths automatically — no absolute paths needed.
+Use **relative paths from the skill directory root** to reference bundled files. Shell commands resolve relative paths from their working directory, which may be the user's project. When a command uses a relative script path, set its working directory to the directory containing `SKILL.md`. When the command needs to run from the project, resolve the script path against the skill directory and pass the resulting absolute path to the shell.
 
 List available scripts in your `SKILL.md` so the agent knows they exist:
 
@@ -104,6 +104,9 @@ Then instruct the agent to run them:
 ````markdown SKILL.md
 ## Workflow
 
+Run these commands from the directory containing this `SKILL.md`. Set
+`INPUT_FILE` and `RESULTS_FILE` to the absolute paths of the files to read.
+
 1. Run the validation script:
    ```bash
    bash scripts/validate.sh "$INPUT_FILE"
@@ -111,12 +114,12 @@ Then instruct the agent to run them:
 
 2. Process the results:
    ```bash
-   python3 scripts/process.py --input results.json
+   python3 scripts/process.py --input "$RESULTS_FILE"
    ```
 ````
 
 <Note>
-The same relative-path convention works in support files like `references/*.md` — script execution paths (in code blocks) are relative to the **skill directory root**, because the agent runs commands from there.
+References to bundled scripts in support files like `references/*.md` still start at the **skill directory root**.
 </Note>
 
 ## Self-contained scripts
