@@ -413,4 +413,14 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "AReaL-Harness",
+    description: "AReaL-Harness is an open-source coding agent written in Rust. It discovers project and personal skills and loads instructions and supporting files on demand.",
+    url: "https://github.com/areal-project/AReaL-Harness",
+    lightSrc: "/images/logos/areal-harness/light.svg",
+    darkSrc: "/images/logos/areal-harness/dark.svg",
+    scale: 0.42,
+    instructionsUrl: "https://github.com/areal-project/AReaL-Harness/blob/main/docs/guides/skills.en.md",
+    sourceCodeUrl: "https://github.com/areal-project/AReaL-Harness",
+  },
 ];
