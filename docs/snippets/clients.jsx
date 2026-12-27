@@ -413,4 +413,13 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "Karigo",
+    description: "Karigo is a free AI coding agent for VS Code that works with any model, from Claude and OpenAI to models on your own computer. After each change, it shows which changed lines no test ran.",
+    url: "https://karigo.dev/",
+    lightSrc: "/images/logos/karigo/karigo-logo-light.svg",
+    darkSrc: "/images/logos/karigo/karigo-logo-dark.svg",
+    scale: 0.5,
+    instructionsUrl: "https://karigo.dev/guides/extending/",
+  },
 ];
