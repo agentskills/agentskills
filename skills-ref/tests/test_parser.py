@@ -186,3 +186,33 @@ Body
     # Verify to_dict outputs as "allowed-tools" (hyphenated)
     d = props.to_dict()
     assert d["allowed-tools"] == "Bash(jq:*) Bash(git:*)"
+
+def test_nested_metadata_values_are_not_coerced_to_repr_strings():
+    content = """---
+name: my-skill
+description: A test skill
+metadata:
+  author: Test Author
+  hermes:
+    enabled: true
+    level: 3
+    tags:
+      - Category
+      - Subcategory
+---
+Body
+"""
+    metadata, _ = parse_frontmatter(content)
+    assert metadata["metadata"]["author"] == "Test Author"
+    assert metadata["metadata"]["hermes"] == {
+        "enabled": "true",
+        "level": "3",
+        "tags": ["Category", "Subcategory"],
+    }
+
+
+def test_non_mapping_metadata_is_rejected():
+    for block in ("metadata: just-a-string", "metadata:\n  - alpha\n  - beta"):
+        content = f"---\nname: my-skill\ndescription: A test skill\n{block}\n---\nBody\n"
+        with pytest.raises(ParseError, match="'metadata' must be a YAML mapping"):
+            parse_frontmatter(content)
