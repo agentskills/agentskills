@@ -58,8 +58,13 @@ def parse_frontmatter(content: str) -> tuple[dict, str]:
     if not isinstance(metadata, dict):
         raise ParseError("SKILL.md frontmatter must be a YAML mapping")
 
-    if "metadata" in metadata and isinstance(metadata["metadata"], dict):
-        metadata["metadata"] = {str(k): str(v) for k, v in metadata["metadata"].items()}
+    # strictyaml resolves every YAML scalar to str, so coercing values with
+    # str() is a no-op for scalars and turns nested mappings/sequences into
+    # Python repr strings, destroying structured client metadata.
+    # A non-mapping metadata field would violate SkillProperties.metadata:
+    # dict[str, str], so reject it here rather than passing it through.
+    if "metadata" in metadata and not isinstance(metadata["metadata"], dict):
+        raise ParseError("SKILL.md 'metadata' must be a YAML mapping")
 
     return metadata, body
 
