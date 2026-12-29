@@ -288,6 +288,17 @@ my-service    running   2025-01-15
 
 **Separate data from diagnostics:** send structured data to stdout and progress messages, warnings, and other diagnostics to stderr. This lets the agent capture clean, parseable output while still having access to diagnostic information when needed.
 
+When a script returns a page of results, include a way to tell whether more results are available. For example, a script that lists checks on a commit might return this first page for `--limit 2`:
+
+```json
+{
+  "checks": ["build", "lint"],
+  "next_offset": 2
+}
+```
+
+The agent can pass `--offset 2` to fetch the next page. In this example, `"next_offset": null` signals the last page. This distinction matters when the final page also contains exactly two checks.
+
 ### Further considerations
 
 - **Idempotency.** Agents may retry commands. "Create if not exists" is safer than "create and fail on duplicate."
