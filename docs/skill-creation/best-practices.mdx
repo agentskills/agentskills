@@ -89,6 +89,8 @@ The [specification](/specification#progressive-disclosure) recommends keeping `S
 
 The key is telling the agent *when* to load each file. "Read `references/api-errors.md` if the API returns a non-200 status code" is more useful than a generic "see references/ for details." This lets the agent load context on demand rather than up front, which is how [progressive disclosure](/specification#progressive-disclosure) is designed to work.
 
+Before sharing a skill, test an installed or extracted copy in a clean workspace where the original source directory isn't available. Check that the referenced files are included in the copy and resolve relative paths from the skill root (the directory containing `SKILL.md`), not from the project's checkout or working directory. Exercise a task that actually uses those files — validating frontmatter alone won't catch missing references, scripts, or assets.
+
 ## Calibrating control
 
 Not every part of a skill needs the same level of prescriptiveness. Match the specificity of your instructions to the fragility of the task.
