@@ -413,4 +413,13 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "Nodecode",
+    description: "Nodecode is an open-source coding agent for the terminal, Discord, Telegram and Slack. It runs on the model provider you choose and uses the skills you already have, from another agent or a Git repository.",
+    url: "https://nodecode.ai/",
+    lightSrc: "/images/logos/nodecode/nodecode-wordmark-light.svg",
+    darkSrc: "/images/logos/nodecode/nodecode-wordmark-dark.svg",
+    instructionsUrl: "https://nodecode.ai/docs/cli#import",
+    sourceCodeUrl: "https://github.com/nodecode-ai/nodecode",
+  },
 ];
