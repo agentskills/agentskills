@@ -413,4 +413,13 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "Laze",
+    description: "Laze is a team chat where people and their AI agents work together. Skills are installed per agent, from the Laze catalogue or as your own.",
+    url: "https://laze.so/",
+    lightSrc: "/images/logos/laze/laze-logo-light.svg",
+    darkSrc: "/images/logos/laze/laze-logo-dark.svg",
+    scale: 0.8,
+    instructionsUrl: "https://laze.so/docs/governance/connectors-and-skills",
+  },
 ];
