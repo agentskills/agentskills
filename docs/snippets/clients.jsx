@@ -413,4 +413,12 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "Automatio",
+    description: "Automatio is an AI agent for automation, coding and research in one chat. It runs in the browser and in the cloud, and uses skills you write or import from a SKILL.md or zip file.",
+    url: "https://automatio.ai/",
+    lightSrc: "/images/logos/automatio/automatio-wordmark-light.svg",
+    darkSrc: "/images/logos/automatio/automatio-wordmark-dark.svg",
+    instructionsUrl: "https://automatio.ai/docs/skills",
+  },
 ];
