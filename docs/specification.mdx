@@ -244,4 +244,4 @@ Use the [skills-ref](https://github.com/agentskills/agentskills/tree/main/skills
 skills-ref validate ./my-skill
 ```
 
-This checks that your `SKILL.md` frontmatter is valid and follows all naming conventions.
+The reference command parses the YAML, checks top-level keys against its own list, and validates `name`, `description`, and `compatibility`. It does not validate the types of [`license`](#license-field), [`metadata`](#metadata-field), or [`allowed-tools`](#allowed-tools-field). Check those fields separately.
