@@ -52,7 +52,7 @@ Agent Skills are supported by a large number of AI tools and agentic clients —
 
 ## Open development
 
-The Agent Skills format was originally developed by [Anthropic](https://www.anthropic.com/), released as an open standard, and has been adopted by a growing number of agent products. The standard is open to contributions from the broader ecosystem — see [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to get involved.
+The Agent Skills format was originally developed by [Anthropic](https://www.anthropic.com/), released as an open standard, and adopted by a growing number of agent products. Agent Skills is governed as an open project under the Agentic AI Foundation and LF Projects, LLC — see [`GOVERNANCE.md`](GOVERNANCE.md) and [`MAINTAINERS.md`](MAINTAINERS.md) for project governance, and [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to get involved.
 
 ## License
 
