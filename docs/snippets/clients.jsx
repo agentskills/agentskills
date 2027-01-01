@@ -413,4 +413,14 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "Reformed Agent",
+    description: "Reformed Agent is an open-source, MIT-licensed Rust port of Hermes Agent that runs across CLI, Ratatui TUI, Tauri v2 desktop app and chat platforms without Python or Node.js, with built-in Agent Skills discovery and security scanning.",
+    url: "https://duguid.com.au/reformed-agent",
+    lightSrc: "/images/logos/reformed-agent/reformed-agent-logo-light.svg",
+    darkSrc: "/images/logos/reformed-agent/reformed-agent-logo-dark.svg",
+    scale: 0.45,
+    instructionsUrl: "https://github.com/yungSNAT/reformed-agent/blob/main/README.md#skills-and-registry-surface",
+    sourceCodeUrl: "https://github.com/yungSNAT/reformed-agent",
+  },
 ];
