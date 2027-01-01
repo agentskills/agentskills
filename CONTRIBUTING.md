@@ -33,7 +33,7 @@ Submit a pull request with:
 2. **A client entry** — Add your product to the array in [`docs/snippets/clients.jsx`](docs/snippets/clients.jsx).
 3. **Product information** — In your PR description, include your product name, a link to your product, and a link to documentation showing your Skills implementation.
 
-We may ask for a demo or screenshot to verify the implementation. Logo requests are reviewed by the Anthropic team.
+We may ask for a demo or screenshot to verify the implementation. Listing requests are reviewed by the project maintainers against the criteria above, with appeals to the Core Maintainers as described in [`GOVERNANCE.md`](GOVERNANCE.md).
 
 ### Reference Library (`skills-ref/`)
 
@@ -108,6 +108,12 @@ When submitting AI-assisted contributions, please ensure they include:
 ### What we'll close
 
 We reserve the right to close submissions that appear to not follow the disclosure policy.
+
+## Governance and Policies
+
+Agent Skills is governed as an open project under the Agentic AI Foundation and LF Projects, LLC. See [`GOVERNANCE.md`](GOVERNANCE.md) for project roles, decision processes, and how substantive specification changes are reviewed, and [`MAINTAINERS.md`](MAINTAINERS.md) for current role holders.
+
+All participants are subject to the LF Projects Code of Conduct, Antitrust Policy, and other applicable [LF Projects policies](https://www.lfprojects.org/policies/).
 
 ## License
 
