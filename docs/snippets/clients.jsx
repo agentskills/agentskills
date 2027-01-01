@@ -413,4 +413,13 @@ export const clients = [
     instructionsUrl: "https://docs.openclaw.ai/tools/skills",
     sourceCodeUrl: "https://github.com/openclaw/openclaw",
   },
+  {
+    name: "ezCODE",
+    description: "Open-source AI coding CLI written in Rust with multi-tab sessions, diff review, rewind, MCP, hooks, and a local background server.",
+    url: "https://ezcodeoss.dev/",
+    lightSrc: "/images/logos/ezcode/ezcode-wordmark-light.svg",
+    darkSrc: "/images/logos/ezcode/ezcode-wordmark-dark.svg",
+    instructionsUrl: "https://ezcodeoss.dev/docs/tools#skills",
+    sourceCodeUrl: "https://github.com/0xJ1nn/ezcode",
+  },
 ];
