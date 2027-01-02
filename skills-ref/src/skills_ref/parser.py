@@ -22,7 +22,7 @@ def find_skill_md(skill_dir: Path) -> Optional[Path]:
     """
     for name in ("SKILL.md", "skill.md"):
         path = skill_dir / name
-        if path.exists():
+        if path.is_file():
             return path
     return None
 
