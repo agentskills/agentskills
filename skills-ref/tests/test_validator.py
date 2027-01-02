@@ -288,3 +288,12 @@ Body
 """)
     errors = validate(skill_dir)
     assert errors == [], f"Expected no errors, got: {errors}"
+
+
+def test_skill_md_is_directory(tmp_path):
+    """Test that a directory named SKILL.md returns a validation error instead of raising IsADirectoryError."""
+    skill_dir = tmp_path / "invalid-skill"
+    (skill_dir / "SKILL.md").mkdir(parents=True)
+    errors = validate(skill_dir)
+    assert len(errors) == 1
+    assert "Missing required file: SKILL.md" in errors[0]
